@@ -23,11 +23,12 @@ The files are on the [release page](https://github.com/oonert/overclock-map-data
 | `USA_XX.bin` | The speed limits for one state. `XX` is the state code, for example `USA_WA.bin`. |
 | `USA_XX.csv` | The fuel station list for one state. |
 
-The build date of a file is the date of the OpenStreetMap data in it. Each speed limits file has its build date and the credit in its header.
+The build date of a file is the date of the OpenStreetMap data in it. Each file has its build date and the credit in its header.
 
 ## Formats
 
 - Speed limits: [FORMAT_SPEED.md](FORMAT_SPEED.md)
+- Fuel station lists: [FORMAT_FUEL.md](FORMAT_FUEL.md)
 
 ## Safety
 
