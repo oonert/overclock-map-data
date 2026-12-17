@@ -32,4 +32,4 @@ The build date of a file is the date of the OpenStreetMap data in it. Each file 
 
 ## Safety
 
-The speed limit on the OVERCLOCK screen is a guide. Map data can be old or wrong. School zones, work zones and signs that change with the time of day are not in the files. Obey the posted signs.
+The speed limit sign is for information only. The limits come from public map data and can be wrong, out of date or missing. OVERCLOCK does not know school zones, work zones or temporary limits. Always obey the posted signs.
